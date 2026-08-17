@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"></head><body>
+<table>
+<tr>
+<th>Fecha Reserva</th><th>Alojamiento</th><th>Elemento</th><th>Id reserva</th>
+<th>Fecha entrada</th><th>Fecha salida</th><th>noches</th><th>Cliente</th>
+<th>Importe</th><th>Comisión</th><th>Estado</th><th>¿Pagada?</th><th>Operador</th>
+</tr>
+<tr id_casa="580392" id_reserva="10001">
+<td>15/01/2024</td><td>S30 Reina Victoria</td><td>2202 G. MIRÓ AZUL</td><td>10001</td>
+<td>20/02/2024</td><td>22/02/2024</td><td>2</td><td>Cliente Sintético A</td>
+<td>298,08</td><td>29,81</td><td>OK</td><td>PAGADA</td><td>Booking.com</td>
+</tr>
+<tr id_casa="580392" id_reserva="10002">
+<td>16/01/2024</td><td>S30 Reina Victoria</td><td>2203 Habitación Estándar</td><td>10002</td>
+<td>25/02/2024</td><td>28/02/2024</td><td>3</td><td>Cliente Sintético B</td>
+<td>1.173,52</td><td>0</td><td style="display:none">CANCELADA</td><td>SIN PAGAR</td><td>Mi web</td>
+</tr>
+</table>
+</body></html>

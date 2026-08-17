@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><body>
+<table>
+<tr>
+<th>Fecha Reserva</th><th>Alojamiento</th><th>Elemento</th><th>Id reserva</th>
+<th>Fecha entrada</th><th>Fecha salida</th><th>noches</th><th>Cliente</th>
+<th>Importe</th><th>Comisión</th><th>Estado</th><th>¿Pagada?</th><th>Operador</th>
+</tr>
+</table>
+</body></html>
