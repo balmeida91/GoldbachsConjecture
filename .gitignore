@@ -1,0 +1,9 @@
+# F5.1 MisterPlan profiling outputs (may contain aggregated hotel data)
+var/f5-profile/
+storage/analysis/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

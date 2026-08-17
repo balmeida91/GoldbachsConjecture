@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html><body>
+<table>
+<tr>
+<th>Fecha Reserva</th><th>Alojamiento</th><th>Elemento</th><th>Id reserva</th>
+<th>Fecha entrada</th><th>Fecha salida</th><th>noches</th><th>Cliente</th>
+<th>Importe</th><th>Comisión</th><th>Estado</th><th>¿Pagada?</th><th>Operador</th><th>Notas Extra</th>
+</tr>
+<tr id_casa="581286" id_reserva="30001">
+<td>05/04/2024</td><td>Prado Sastre</td><td>2202 G. MIRO AZUL</td><td>30001</td>
+<td>15/04/2024</td><td>17/04/2024</td><td>2</td><td>Synthetic</td>
+<td>200,00</td><td>20,00</td><td>OK</td><td>PAGADA</td><td>Cloud</td><td>extra</td>
+</tr>
+<tr id_casa="581286" id_reserva="30002">
+<td>06/04/2024</td><td>Prado Sastre</td><td>2202 G. MIRÓ AZUL</td><td>30002</td>
+<td>18/04/2024</td><td>20/04/2024</td><td>2</td><td>Synthetic</td>
+<td>210,00</td><td>21,00</td><td>OK</td><td>PAGADA</td><td>Cloud</td><td>extra</td>
+</tr>
+<tr id_casa="581286" id_reserva="30001">
+<td>07/04/2024</td><td>Prado Sastre</td><td>2202 G. MIRÓ AZUL</td><td>30001</td>
+<td>21/04/2024</td><td>23/04/2024</td><td>5</td><td>Synthetic</td>
+<td>invalid</td><td></td><td>OK</td><td>PAGADA</td><td>Nuevo Operador XYZ</td><td>extra</td>
+</tr>
+</table>
+</body></html>
